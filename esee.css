@@ -1,0 +1,46 @@
+table
+{
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 50%;
+    left: 50%;
+    background-color: rgb(169, 169, 209);
+    font-family: "Pixelify Sans", sans-serif;
+    padding: 20px;
+    overflow-y: scroll;
+    overflow-y:scroll;
+    height:500px;
+    display:block;
+    border-radius: 10px;
+    background: url("table3.gif");
+    border-radius: 10px;
+    border-collapse: collapse;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+tr
+{
+    
+    box-shadow: rgba(156, 204, 12, 0.56) 0px 22px 70px 4px;
+    border : 1.5px solid white;
+    border-radius: 10px;
+    background-image: url("table1.gif");
+    color: white;
+    font-size: 22px;
+    text-shadow: 0px 4px 3px rgba(221, 235, 144, 0.4),
+             0px 8px 13px rgba(217, 245, 10, 0.1),
+             0px 18px 23px rgba(185, 223, 33, 0.1);
+
+}
+td
+{
+    box-shadow: rgba(214, 128, 8, 0.242) 0px 22px 70px 4px;
+    border: 2px solid white;
+    padding: 10px;
+    letter-spacing: 1px;
+    background-image: url("table2.gif");
+    text-shadow: 0px 4px 3px rgba(255, 255, 255, 0.4),
+             0px 8px 13px rgba(0,0,0,0.1),
+             0px 18px 23px rgba(0,0,0,0.1);
+    
+}

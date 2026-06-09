@@ -1,0 +1,176 @@
+form
+{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("tabel2.gif");
+    font-family: "Pixelify Sans", sans-serif;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    top: 50%;
+    left: 50%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+    border-radius: 10px;
+    width: 900px;
+    height: 450px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: rgb(11, 59, 113) 0px 20px 30px -10px;
+}
+
+
+#sName
+{
+    position: relative;
+    bottom: 2px;
+    color: white;
+    text-shadow: 0px 4px 3px rgba(0,0,0,0.4),
+    0px 8px 13px rgba(0,0,0,0.1),
+    0px 18px 23px rgba(0,0,0,0.1);
+    font-style: italic;
+    font-size: 30px;
+}
+
+#name
+{
+    
+
+    position: relative;
+    top: -5px;
+    box-shadow: rgb(15, 8, 113) 0px 20px 30px -10px;
+    color: white;
+    border: 2px solid #000;
+    height: 35px;
+    width: 300px;
+    font-size: 25px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    padding: 2px;
+    text-align: center;
+    font-family: "Pixelify Sans", sans-serif;
+    background-image:  url("tabel3.gif");
+    border: white solid 1.5px;
+    
+}
+
+#sMes
+{
+    position: relative;
+    top: -14px;
+    color: white;
+    text-shadow: 0px 4px 3px rgba(0,0,0,0.4),
+             0px 8px 13px rgba(0,0,0,0.1),
+             0px 18px 23px rgba(0,0,0,0.1);
+    font-style: italic;
+    font-size: 30px;
+}
+
+#message
+{
+    background-repeat: no-repeat;
+    background-size: cover;
+      
+    position: relative;
+    top: -15px;
+    box-shadow: rgb(22, 3, 97) 0px 20px 30px -10px;
+    color: white;
+    border: 2px solid #000;
+    width: 800px;
+    height: 1000px;
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 5px;
+    font-family: "Pixelify Sans", sans-serif;
+    background-image:  url("tabel3.gif");
+    resize: none;
+    border: white solid 1.5px;
+}
+
+#sRate
+{
+    color: white;
+    text-shadow: 0px 4px 3px rgba(0,0,0,0.4),
+             0px 8px 13px rgba(0,0,0,0.1),
+             0px 18px 23px rgba(0,0,0,0.1);
+    font-style: italic;
+    font-size: 30px; 
+}
+
+#priority
+{
+    box-shadow: rgb(41, 14, 131) 0px 20px 30px -10px;
+    color: rgb(95, 200, 144);
+    border: 2px solid #000;
+    height: 35px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    margin-left: 35%;
+    border-radius: 5px;
+    padding: 2px;
+    text-align: center;
+    font-family: "Pixelify Sans", sans-serif;
+    background-image:  url("navBack.gif");
+    text-align: center;
+    width:100px;
+    border: white solid 1.5px;
+}
+
+#sLeg
+{
+    color: white;
+    text-shadow: 0px 4px 3px rgba(0,0,0,0.4),
+    0px 8px 13px rgba(0,0,0,0.1),
+    0px 18px 23px rgba(0,0,0,0.1);
+    font-style: italic;
+    font-size: 25px; 
+    margin-bottom: 10px;
+}
+
+#sYN
+
+{
+    color: white;
+    text-shadow: 0px 4px 3px rgba(0,0,0,0.4),
+             0px 8px 13px rgba(0,0,0,0.1),
+             0px 18px 23px rgba(0,0,0,0.1);
+    font-size: 25px; 
+    margin-bottom: 10px;
+    display: flex;
+    font-size: 20px;
+    position: relative;
+    left: -9999px;
+   
+}
+
+#sY
+{
+    position: relative;
+    right: -9999px;
+}
+#sN
+{
+    position: relative;
+    left: -9999px;
+}
+
+#sBut
+
+{
+    box-shadow: rgb(12, 21, 104) 0px 20px 30px -10px;
+    font-size: 30px;
+    width: 100px;
+    height: 40px;
+    color: white;
+    font-family: "Pixelify Sans", sans-serif;
+    background-image:  url("tabel3.gif"); 
+    border-radius: 5px;
+    cursor: pointer; 
+    position: relative;
+    top:-15px;
+    border: white solid 1.5px;
+}
+

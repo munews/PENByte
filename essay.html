@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>𝙿𝚎𝚗𝙱𝚢𝚝𝚎</title>
+    <link rel="icon" href="pbIcon.png">
+    <link rel="stylesheet" href="homeStyle.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="essayStyle.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=VT323&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="vignette"></div>
+    <video autoplay muted loop id="myVideo">
+        <source src="pbBack.mp4" type="video/mp4">
+    </video>
+
+    <img id="logo1" src="pbIcon.png">
+    <p id="textPB" class="pixelFont">PenByte</p>
+
+    <div class="sec-center">
+        <input  class="dropdown" type="checkbox" id="dropdown" name="dropdown"/>
+        <label  class="for-dropdown" for="dropdown">Menu<i class="uil uil-arrow-down"></i></label>
+        <div class="section-dropdown"> 
+            <a href="pixelArt.html" style="font-family: Pixelify Sans ,sans-serif;" id="as">Pixel Art<i class="uil uil-arrow-right"></i></a>
+            <input class="dropdown-sub" type="checkbox" id="dropdown-sub" name="dropdown-sub"/>
+            <label class="for-dropdown-sub" for="dropdown-sub" style="font-family: Pixelify Sans ,sans-serif;" >Tools<i class="uil uil-plus"></i></label>
+            <div class="section-dropdown-sub"> 
+                <a href="essay.html" style="font-family: Pixelify Sans ,sans-serif;" id="as">Essay<i class="uil uil-arrow-right"></i></a>
+                <a href="music.html" style="font-family: Pixelify Sans ,sans-serif;" id="as">Music<i class="uil uil-arrow-right"></i></a>
+            </div>
+            <a href="Review.html" style="font-family: Pixelify Sans ,sans-serif;" id="as">Write a Review <i class="uil uil-arrow-right"></i></a>
+            <a href="infor.html" style="font-family: Pixelify Sans ,sans-serif;" id="as">Information <i class="uil uil-arrow-right"></i></a>
+            <a href="home.html" style="font-family: Pixelify Sans ,sans-serif;" id="as">Home <i class="uil uil-arrow-right"></i></a>
+        </div>
+    </div>
+
+    <form > 
+		<button style="z-index: 1;" id="goBack" type="button" onclick="history.back()"><img  style="z-index: 1;width:70px;"id="butp" src="backBut.gif"></button>
+	</form>
+
+
+    <form action="http://localhost/prc2.php" method="post">
+
+        <label id="sName" for="name">Title</label>
+        <input type="text" id="name" name="name">
+        
+        <label id="sMes" for="message">Text</label>
+        <textarea id="message" name="message"></textarea>
+
+        <div style="display: none;">
+        <label id="sRate" for="priority">Rating</label>
+        <select id="priority" name="priority">
+            <option value="1">˗ˏˋ ★ ˎˊ˗</option>
+            <option value="2" selected>˗ˏˋ ★★ ˎˊ˗</option>
+            <option value="3">˗ˏˋ ★★★ ˎˊ˗</option>
+        </select>
+
+
+            <legend id="sLeg">Do you recommand to others?</legend>
+            <div id="sYN">
+            <label id="sY" >
+                <input  type="radio" name="type" value="1" checked>YES
+            </label>
+
+            <br>
+
+            <label id="sN">
+                <input  type="radio" name="type" value="2"> NO
+            </label>
+            </div>
+        </div>
+
+    
+        <br>
+        
+        <button id="sBut">SEND</button>
+        </form>
+
+        <button style="z-index: 1;" id="goBack" type="button" onclick="history.back()"><img  style="z-index: 1;width:70px;"id="butp" src="backBut.gif"></button>
+        <a  href="essay - RO.html"><img id="ro" src="ro.png"></a>
+        <a  href="essay - FR.html"><img id="fr" src="fr.png"></a>
+        <a  href="essay.html">     <img id="en" src="uk.png"></a>
+</body>
+</html>
